@@ -1,0 +1,8 @@
+{
+  "name": "AI AMAR Assistant",
+  "description": "A personalized, high-performance AI assistant developed by Ammar Mostafa Nofal, featuring image analysis, chat history, and a custom persona.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
